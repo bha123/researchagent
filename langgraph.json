@@ -1,0 +1,9 @@
+{
+  "$schema": "https://langgra.ph/schema.json",
+  "dependencies": ["."],
+  "graphs": {
+    "agent": "/Users/bharathposa/Desktop/workspace/projects/langgraph/langgraph_agent/graph_2.py:graph"
+  },
+  "env":".env"
+
+}
